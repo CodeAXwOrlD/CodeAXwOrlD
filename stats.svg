@@ -92,8 +92,8 @@
     <g class="fade-item" style="animation-delay: 0.15s;" transform="translate(224, 0)">
       <rect x="0" y="0" width="208" height="68" class="stat-box" />
       <text x="14" y="22" class="box-title">Active Consistency</text>
-      <text x="14" y="50" class="box-val" fill="#39d353">52d</text>
-      <text x="194" y="50" text-anchor="end" style="font-size: 10px; fill: #7d8590;">14% active</text>
+      <text x="14" y="50" class="box-val" fill="#39d353">51d</text>
+      <text x="194" y="50" text-anchor="end" style="font-size: 10px; fill: #7d8590;">13% active</text>
     </g>
 
     <!-- Current Streak -->
