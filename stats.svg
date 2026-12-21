@@ -84,7 +84,7 @@
     <g class="fade-item" style="animation-delay: 0.10s;">
       <rect x="0" y="0" width="208" height="68" class="stat-box" />
       <text x="14" y="22" class="box-title">Total Contributions</text>
-      <text x="14" y="50" class="box-val" fill="#58a6ff">209</text>
+      <text x="14" y="50" class="box-val" fill="#58a6ff">205</text>
       <text x="194" y="50" text-anchor="end" style="font-size: 10px; fill: #7d8590;">365 Days</text>
     </g>
 
@@ -120,8 +120,8 @@
     <!-- Multi-segment Progress Bar -->
     <g transform="translate(0, 10)">
       <rect x="0" y="0" width="432" height="10" rx="5" fill="#21262d" />
-      <rect x="0" y="0" width="419" height="10" rx="5" fill="#39d353" />
-      <rect x="419" y="0" width="12" height="10" fill="#58a6ff" />
+      <rect x="0" y="0" width="427" height="10" rx="5" fill="#39d353" />
+      <rect x="427" y="0" width="4" height="10" fill="#58a6ff" />
       <rect x="432" y="0" width="0" height="10" fill="#bc8cff" />
       <rect x="432" y="0" width="2" height="10" rx="5" fill="#d29922" />
     </g>
@@ -132,7 +132,7 @@
       <text x="14" y="9" class="dist-lbl">Commits: <tspan class="dist-val">193</tspan></text>
 
       <circle cx="122" cy="5" r="4" fill="#58a6ff" />
-      <text x="131" y="9" class="dist-lbl">PRs: <tspan class="dist-val">6</tspan></text>
+      <text x="131" y="9" class="dist-lbl">PRs: <tspan class="dist-val">2</tspan></text>
 
       <circle cx="226" cy="5" r="4" fill="#bc8cff" />
       <text x="235" y="9" class="dist-lbl">Reviews: <tspan class="dist-val">0</tspan></text>
